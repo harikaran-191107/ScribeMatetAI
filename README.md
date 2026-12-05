@@ -1,3 +1,5 @@
+![Scriptmate AI Banner](assets/banner.png)
+
 # 🎙️ Scriptmate AI
 
 ### Transform Documents into Spoken Content.
