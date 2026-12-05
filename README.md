@@ -1,10 +1,10 @@
 ![Scriptmate AI Banner](assets/banner.png)
 
-# 🎙️ Scriptmate AI
+# 🎙️ Scribemate AI
 
 ### Transform Documents into Spoken Content.
 
-Scriptmate AI is a web-based document dictation workspace designed to make reading and learning easier. It allows users to upload documents, extract their text, and listen to the content using customizable speech playback controls.
+Scribemate AI is a web-based document dictation workspace designed to make reading and learning easier. It allows users to upload documents, extract their text, and listen to the content using customizable speech playback controls.
 
 ## ✨ Key Features
 
@@ -35,7 +35,7 @@ Scriptmate AI is a web-based document dictation workspace designed to make readi
 ## 📂 Project Structure
 
 ```text
-Scriptmate-AI/
+Scribemate-AI/
 │
 ├── Frontend/
 │   ├── index.html
@@ -57,13 +57,13 @@ Scriptmate-AI/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/harikaran-191107/ScriptMatetAI
+git clone https://github.com/harikaran-191107/ScribeMatetAI
 ```
 
 ### 2. Navigate to the project
 
 ```bash
-cd Scriptmate-AI
+cd Scribemate-AI
 ```
 
 ### 3. Install backend dependencies
@@ -85,12 +85,12 @@ Make sure the backend is running and the frontend is configured to communicate w
 
 ## 🎯 Project Objective
 
-The objective of Scriptmate AI is to make document reading more convenient and accessible by combining document text extraction with customizable speech playback.
+The objective of Scribemate AI is to make document reading more convenient and accessible by combining document text extraction with customizable speech playback.
 
 ## 📸 Project Screenshots
 
 ### 1. Main Dashboard
-![Scriptmate AI Dashboard](assets/dashboard.png)
+![Scribemate AI Dashboard](assets/dashboard.png)
 
 ### 2. Document Upload
 ![Document Upload](assets/upload-section.png)
@@ -100,6 +100,7 @@ The objective of Scriptmate AI is to make document reading more convenient and a
 
 ### 4. Extracted Text
 ![Extracted Text](assets/extracted-text.png)
+
 
 ## 👨‍💻 Developer
 
