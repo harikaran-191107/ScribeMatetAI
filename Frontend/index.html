@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ScribeMate AI | Professional Dictation Workspace</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- PDF.js library for PDF parsing -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <!-- Mammoth.js for Word (.docx) parsing -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
+</head>
+<body>
+
+  <header class="app-header">
+    <div class="brand-chip">AI-powered dictation workspace</div>
+    <div class="logo">
+      <span class="icon">🎙️</span>
+      <h1>Scribe<span>Mate AI</span></h1>
+    </div>
+    <p class="tagline">Turn documents into polished spoken notes with clarity and control.</p>
+  </header>
+
+  <main class="container">
+    <!-- Upload Section -->
+    <section class="card upload-card">
+      <h2>Upload Assignment File</h2>
+      <div class="upload-dropzone" id="dropzone">
+        <input type="file" id="fileInput" accept=".pdf,.docx,.txt" hidden />
+        <div class="upload-content">
+          <span class="upload-icon">📄</span>
+          <p><strong>Click to browse</strong> or drag & drop</p>
+          <span class="file-types">Supports: PDF, DOCX, WORD</span>
+        </div>
+      </div>
+      <div id="fileStatus" class="status-badge" style="display: none;"></div>
+    </section>
+
+    <!-- Audio Player Controls -->
+    <section class="card controls-card">
+      <div class="controls-header">
+        <h2>Dictation Control</h2>
+        <span class="shortcut-tip">Tip: Press <strong>Space</strong> to Play / Pause</span>
+      </div>
+
+      <div class="control-actions">
+        <button id="playBtn" class="btn btn-primary">▶ Play All</button>
+        <button id="playSelectedBtn" class="btn btn-accent" title="Select any text below and click this">🎯 Read Selected Only</button>
+        <button id="pauseBtn" class="btn btn-secondary">⏸ Pause</button>
+        <button id="stopBtn" class="btn btn-danger">⏹ Stop</button>
+      </div>
+
+      <div class="settings-grid">
+        <div class="setting-item">
+          <label for="speedRate">Writing Speed: <span id="speedValue">0.35x</span></label>
+          <div class="speed-control">
+            <input type="range" id="speedRate" min="0.15" max="1.25" step="0.05" value="0.35">
+          </div>
+          <span class="speed-hint">Focus the page, then use Up / Down to adjust while dictating</span>
+        </div>
+        <div class="setting-item">
+          <label for="voiceSelect">Voice / Accent</label>
+          <select id="voiceSelect"></select>
+        </div>
+      </div>
+    </section> 
+
+    <!-- Extracted Text Area -->
+    <section class="card editor-card">
+      <div class="editor-header">
+        <h2>Extracted Text</h2>
+        <span class="selection-indicator" id="selectionStatus">Highlight text to dictate specific section</span>
+      </div>
+      <textarea id="extractedText" autocomplete="off" placeholder="Upload a document above or type/paste your content here directly..."></textarea>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
