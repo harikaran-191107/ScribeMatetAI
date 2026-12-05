@@ -85,6 +85,20 @@ Make sure the backend is running and the frontend is configured to communicate w
 
 The objective of Scriptmate AI is to make document reading more convenient and accessible by combining document text extraction with customizable speech playback.
 
+## 📸 Project Screenshots
+
+### 1. Main Dashboard
+![Scriptmate AI Dashboard](assets/dashboard.png)
+
+### 2. Document Upload
+![Document Upload](assets/upload-section.png)
+
+### 3. Dictation Controls
+![Dictation Controls](assets/dictation-controls.png)
+
+### 4. Extracted Text
+![Extracted Text](assets/extracted-text.png)
+
 ## 👨‍💻 Developer
 
 Developed as a web development project.
